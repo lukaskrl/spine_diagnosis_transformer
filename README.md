@@ -2,14 +2,14 @@
 
 Out-of-field lumbar bone mineral density (BMD) estimation from thoracic CT, using
 3D transformers. Routine thoracic CT often stops at or above T12, so it never
-captures L2–L4 — the region DXA uses to diagnose osteoporosis. Predicting lumbar
+captures L2–L4. Predicting lumbar
 BMD from such a scan means bridging an anatomy gap (thoracic → lumbar) and a
 modality gap (3D CT → 2D DXA).
 
 ![Out-of-field lumbar BMD inference from thoracic CT](figures/problem-statement.png)
 
 The model predicts two things per scan: BMD in g/cm² (regression) and the bone
-health class — normal / osteopenia / osteoporosis (classification), following the
+health class: normal / osteopenia / osteoporosis (classification), following the
 WHO T-score criteria.
 
 ## Framework
@@ -42,7 +42,7 @@ repository is a pruned, 3D-extended fork of MMDetection 3.3.0.
 
 ## Running
 
-Set `data_root` in `configs/_base_/datasets/` first — the dataset configs point at
+Set `data_root` in `configs/_base_/datasets/` first, the dataset configs point at
 absolute paths.
 
 ```bash
