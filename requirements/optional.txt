@@ -1,0 +1,3 @@
+# Only needed by specific analysis tools
+memory_profiler   # tools/analysis_tools/benchmark.py
+psutil            # tools/analysis_tools/benchmark.py

@@ -1,0 +1,3 @@
+include requirements/*.txt
+recursive-include mmdet/.mim/configs *.py *.yml
+recursive-include mmdet/.mim/tools *.sh *.py

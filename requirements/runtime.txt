@@ -1,0 +1,21 @@
+# Core
+matplotlib
+numpy
+scipy
+shapely
+six
+terminaltables
+tqdm
+
+# 3D medical volume I/O and transforms
+SimpleITK
+monai
+
+# Detection metrics (VerSe / COCO-style evaluation)
+pycocotools
+
+# Regression and classification metrics, plots and dataset statistics
+scikit-learn
+scikit-image
+pandas
+seaborn
