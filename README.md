@@ -86,15 +86,6 @@ pip install -r requirements/tests.txt
 pytest tests/
 ```
 
-## Notes
-
-Two deviations from the manuscript:
-
-- Volumes-of-interest are cropped from the **input** volume rather than the
-  original full-resolution scan, since the pipeline hands the model one resampled
-  volume. The dual-resolution structure is kept; the original HU sampling density
-  is not.
-- Loss balancing uses **fixed weights**, not GradNorm.
 
 ## License
 
